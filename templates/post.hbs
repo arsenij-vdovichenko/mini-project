@@ -1,0 +1,35 @@
+{{#each posts}}
+<div class="post">
+<h2>{{title}}</h2>
+<p>{{content}}</p>
+<button onclick="editPost({{id}})">
+</button>
+
+<button onclick="deletePost({{id}})">
+Видалити
+</button>
+
+<h3>Коментарі</h3>
+
+<ul>
+
+{{#each comments}}
+
+<li>{{this}}</li>
+
+{{/each}}
+
+</ul>
+
+<input
+type="text"
+id="comment-{{id}}"
+placeholder="Коментар"
+>
+
+<button onclick="addComment({{id}})">
+Додати коментар
+</button>
+
+</div>
+{{/each}}
